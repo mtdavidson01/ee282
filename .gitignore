@@ -658,3 +658,4 @@ code/bin/*
 !data/processed/README.md
 !data/raw/README.md
 !data/README.md
+output/reports/fastp/
