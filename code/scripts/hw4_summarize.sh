@@ -4,9 +4,8 @@
 eval "$(mamba shell hook --shell bash)"
 mamba activate ee282
 
-# download genomes necessary from flybase - gzipped fasta file for all chromosomes
-# can probably just take this straight up from hw3
-
+# download genomes from flybase
+wget -O data/raw/dmel-all-chromosome-r6.69.fasta.gz "https://s3ftp.flybase.org/genomes/dmel/dmel_r6.69_FB2026_03/fasta/dmel-all-chromosome-r6.69.fasta.gz"
 
 
 # generate fasta files and cumulative distribution plots split by genome size:
