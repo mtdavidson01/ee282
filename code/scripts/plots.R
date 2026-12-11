@@ -7,11 +7,15 @@ library(stringr)
 plot_heatmap <- function(strain, input_tsv, output_png, mutNum) {
 
 # make correct isolate name vector
-isolates <- c("ancestor",
-              paste0("RM", 1:mutNum))
+isolates <- paste0("RM", 1:mutNum)
     
 # load tsv
 tsv <- read.delim(input_tsv)
+
+# make empty size column if it doesn't exist already
+if (!"size" %in% names(tsv)) {
+ tsv$size <- NA
+}
   
 # define categories of mutations
 mutation_categories <- c("nonsense",
